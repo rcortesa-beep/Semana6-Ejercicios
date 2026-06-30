@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/Numero 2/Numero 2.iml" filepath="$PROJECT_DIR$/Numero 2/Numero 2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Numero 3/Numero 3.iml" filepath="$PROJECT_DIR$/Numero 3/Numero 3.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Numero4/Numero4.iml" filepath="$PROJECT_DIR$/Numero4/Numero4.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Semana 6.iml" filepath="$PROJECT_DIR$/Semana 6.iml" />
+    </modules>
+  </component>
+</project>
