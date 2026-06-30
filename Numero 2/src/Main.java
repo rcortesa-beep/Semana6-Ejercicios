@@ -1,23 +1,18 @@
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
     public static void main(String[] args) {
-        System.out.println("Figura");
-        Figura figuraGenerica = new Figura("Figura");
-        System.out.println("Nombre: " + figuraGenerica.getNombre());
-        System.out.println("Area: " + figuraGenerica.calcularArea());
-        System.out.println("Perimetro: " + figuraGenerica.calcularPerimetro());
+        System.out.println("Figura Abstracta");
 
-        System.out.println("\nRectangulo");
-        Rectangulo rectangulo = new Rectangulo("RRectangulo", 5.0, 3.0);
-        System.out.println("Nombre: " + rectangulo.getNombre());
-        System.out.println("Area: " + rectangulo.calcularArea());
-        System.out.println("Perimetro: " + rectangulo.calcularPerimetro());
+        Rectangulo rect = new Rectangulo("ARectangulo", 5.0, 4.0);
+        System.out.println("Nombre: " + rect.getNombre());
+        System.out.println("Area Rectangulo: " + rect.calcularArea());
+        System.out.println("Perimetro Rectangulo: " + rect.calcularPerimetro());
 
-        System.out.println("\nCirculo");
-        Circulo circulo = new Circulo("RCirculo", 4.0);
-        System.out.println("Nombre: " + circulo.getNombre());
-        System.out.printf("Area: %.2f\n", circulo.calcularArea());
-        System.out.printf("Perimetro: %.2f\n", circulo.calcularPerimetro());
+        System.out.println();
+
+        Circulo circ = new Circulo("ACirculo", 3.0);
+        System.out.println("Nombre: " + circ.getNombre());
+        System.out.printf("Area Circulo: %.2f\n", circ.calcularArea());
+        System.out.printf("Perimetro Circulo: %.2f\n", circ.calcularPerimetro());
+
     }
 }

@@ -1,4 +1,4 @@
-public class Figura {
+public abstract class Figura {
     private String nombre;
 
     public Figura(String nombre) {
@@ -9,11 +9,6 @@ public class Figura {
         return nombre;
     }
 
-    public double calcularArea() {
-        return 0.0;
-    }
-
-    public double calcularPerimetro() {
-        return -1.0;
-    }
+    public abstract double calcularArea();
+    public abstract double calcularPerimetro();
 }

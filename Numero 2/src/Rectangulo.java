@@ -8,7 +8,6 @@ public class Rectangulo extends Figura {
         this.altura = altura;
     }
 
-
     public double calcularArea() {
         return this.base * this.altura;
     }
@@ -16,5 +15,4 @@ public class Rectangulo extends Figura {
     public double calcularPerimetro() {
         return 2 * (this.base + this.altura);
     }
-
 }

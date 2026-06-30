@@ -1,5 +1,4 @@
-public class Animal {
-
+abstract class Animal {
     private String tipo;
 
     public Animal(String tipo) {
@@ -9,12 +8,7 @@ public class Animal {
     public String getTipo() {
         return tipo;
     }
-
-    public void setTipo(String tipo) {
-        this.tipo = tipo;
-    }
-
     public void hacerSonido() {
-        System.out.println("El " + this.tipo + " emite un sonido genérico.");
+        System.out.println("El " + this.tipo + " inicia la preparacion para hacer un sonido...");
     }
 }
